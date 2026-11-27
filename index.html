@@ -10,6 +10,7 @@
 <div id="time" style="text-align: center; font-size: 900%;"></div>
 <div id="period" style="text-align: center; font-size: 400%;"></div>
 <div id="periodCountdown" style="text-align: center; font-size: 500%;"></div>
+<div id="thememoji" style="text-align: center; font-size: 800%"></div>
 
 <script>
   var periods = ["Warning","Block 1","Break","Block 2","Lunch","Warning","Block 3","Break","Block 4"]  // there is no period name for the end of the day
@@ -19,6 +20,9 @@
   var endTime;
   var difference;
   var displayedDate;
+
+  var thememojis = ["❄️", "❤️", "🍀", "🌷", "🌸", "☀️", "🎆", "🏖️", "🍎", "🦃", "🌺", "🎄"];
+  document.getElementById("thememoji").innerHTML = thememojis[edmontonNow().getMonth()];
 
   // Date whose local fields reflect America/Edmonton, regardless of the computer's time zone
   function edmontonNow() {
